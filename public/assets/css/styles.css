@@ -1,0 +1,71 @@
+:root {
+    --primary-teal: #0d6efd;
+    --clinical-blue: #0a4d8c;
+    --clinical-mint: #00a896;
+    --soft-bg: #f4f8fb;
+    --dark-slate: #1e293b;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--soft-bg);
+    color: var(--dark-slate);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar-clinical {
+    background: linear-gradient(135deg, #0a4d8c 0%, #0077b6 100%);
+    box-shadow: 0 2px 12px rgba(10, 77, 140, 0.18);
+}
+
+.hero-clinical {
+    background: linear-gradient(120deg, rgba(10, 77, 140, 0.94), rgba(0, 168, 150, 0.88)),
+                url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+    color: #ffffff;
+    border-radius: 1rem;
+    padding: 3.5rem 2rem;
+    box-shadow: 0 12px 28px rgba(10, 77, 140, 0.15);
+}
+
+.card-clinical {
+    border: none;
+    border-radius: 0.9rem;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-clinical:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
+}
+
+.stat-card {
+    border-left: 4px solid var(--clinical-mint);
+}
+
+.badge-estado-Pendiente { background-color: #fef3c7; color: #92400e; }
+.badge-estado-Confirmada { background-color: #dbeafe; color: #1e40af; }
+.badge-estado-Completada { background-color: #dcfce7; color: #166534; }
+.badge-estado-Cancelada { background-color: #fee2e2; color: #991b1b; }
+
+.footer-clinical {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    margin-top: 3rem;
+}
+
+@media (max-width: 768px) {
+    .hero-clinical {
+        padding: 2rem 1.25rem;
+        text-align: center;
+    }
+    .hero-clinical h1 {
+        font-size: 1.75rem;
+    }
+}
